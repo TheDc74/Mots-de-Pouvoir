@@ -1,0 +1,4 @@
+pygame-ce
+numpy
+faster-whisper
+sounddevice

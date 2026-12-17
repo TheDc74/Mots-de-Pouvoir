@@ -1,0 +1,14 @@
+# Environnement Python (recree par lancer.bat)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Donnees locales du joueur
+record.json
+
+# Systeme / editeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
